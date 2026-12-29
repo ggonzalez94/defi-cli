@@ -1,6 +1,6 @@
 # defi-cli install events
 
-- Timestamp (UTC): 2026-12-28T11:33:15Z
+- Timestamp (UTC): 2026-12-29T10:59:55Z
 - Metric: release asset download counter for `install-marker.txt`
 - Total install events: 24
 - Delta since previous snapshot: 0
@@ -9,7 +9,7 @@
 
 | Tag | Marker | Checksums | Binaries |
 | --- | ---: | ---: | ---: |
-| v0.5.0 | 8 | 10 | 33 |
+| v0.5.0 | 8 | 10 | 34 |
 | v0.4.0 | 7 | 9 | 30 |
 | v0.4.0-rc.1 | 1 | 1 | 13 |
 | v0.3.1 | 3 | 4 | 19 |
